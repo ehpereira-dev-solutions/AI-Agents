@@ -1,0 +1,16 @@
+
+#Ignore vscode AI rules
+.github\instructions\codacy.instructions.md
+
+#Chaves secretas - NUNCA enviar ao GitHub/Postman
+.env
+**/.env
+
+#Ambiente virtual - Python
+.venv
+venv/
+
+#Cache gerado automaticamente pelo Python e pelo ADK
+__pycache__/
+*.pyc
+.adk/
